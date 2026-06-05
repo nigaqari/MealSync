@@ -1,0 +1,9 @@
+1	java -cp bin server.CentralServer	Central Server (port 12345)
+2	java -cp bin restaurant.RestaurantNode	Restaurant window (pick profile)
+3	java -cp bin driver.DriverNode	Driver window (enter name)
+4	java -cp bin customer.CustomerNode	Customer window
+5	java -cp bin admin.AdminDashboard	Admin dashboard
+6 (optional)	java -cp bin testing.TestModule	Run all 6 automated tests
+
+
+

@@ -1,0 +1,59 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "TestDriverBroadcast",
+            "request": "launch",
+            "mainClass": "testing.TestDriverBroadcast",
+            "projectName": "COPY PDC LAB FINAL PROJECT_b7980a7c"
+        },
+        {
+            "type": "java",
+            "name": "Central Server",
+            "request": "launch",
+            "mainClass": "server.CentralServer",
+            "projectName": "PDC LAB FINAL PROJECT"
+        },
+        {
+            "type": "java",
+            "name": "Admin Dashboard",
+            "request": "launch",
+            "mainClass": "admin.AdminDashboard",
+            "projectName": "PDC LAB FINAL PROJECT"
+        },
+        {
+            "type": "java",
+            "name": "Restaurant Node",
+            "request": "launch",
+            "mainClass": "restaurant.RestaurantNode",
+            "projectName": "PDC LAB FINAL PROJECT"
+        },
+        {
+            "type": "java",
+            "name": "Driver Node",
+            "request": "launch",
+            "mainClass": "driver.DriverNode",
+            "projectName": "PDC LAB FINAL PROJECT"
+        },
+        {
+            "type": "java",
+            "name": "Customer Node",
+            "request": "launch",
+            "mainClass": "customer.CustomerNode",
+            "projectName": "PDC LAB FINAL PROJECT"
+        }
+    ],
+    "compounds": [
+        {
+            "name": "Launch Full Simulation",
+            "configurations": [
+                "Central Server",
+                "Admin Dashboard",
+                "Restaurant Node",
+                "Driver Node",
+                "Customer Node"
+            ]
+        }
+    ]
+}
